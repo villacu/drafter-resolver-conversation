@@ -1,0 +1,18 @@
+[
+    {
+        "video_path": "assets/house_s02e19_seg02_clip_11/house_s02e19_seg02_clip_11.mp4",
+        "facecrop_path": "assets/house_s02e19_seg02_clip_11/face_crops"
+    },
+    {
+        "video_path": "assets/friends_s02e07_seg02_clip_01/friends_s02e07_seg02_clip_01.mp4",
+        "facecrop_path": "assets/friends_s02e07_seg02_clip_01/face_crops"
+    },
+    {
+        "video_path": "assets/s06e12_seg02_clip_16/s06e12_seg02_clip_16.mp4",
+        "facecrop_path": "assets/s06e12_seg02_clip_16/face_crops"
+    },
+    {
+        "video_path": "assets/met_s06e12_seg02_clip_15/met_s06e12_seg02_clip_15.mp4",
+        "facecrop_path": "assets/met_s06e12_seg02_clip_15/face_crops"
+    }
+]
